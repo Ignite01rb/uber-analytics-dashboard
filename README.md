@@ -18,12 +18,12 @@ The dashboard is structured into multiple views to highlight different operation
 
 ### 2. Time-Based Analysis
 *Detailed breakdown of rides by hour, day of the week, and monthly trends to detect peak demand periods.*
-![Time Analysis](Images/Time%20Analysis.png)
+![Time Analysis](Images/Time_Analysis.png)
 
 ### 3. Trip & Location Details
 *Deep-dive analysis of pickup and drop-off hubs, trip category splits, and trip-level metrics.*
 ![Details](Images/Details.png)
-![Overview Details](Images/Overview%20Details.png)
+![Overview Details](Images/Overview_Details.png)
 
 ### 4. Data Model (Star Schema)
 *The underlying relational model optimized for performance and DAX reporting.*
@@ -52,8 +52,8 @@ The dashboard is structured into multiple views to highlight different operation
 ├── Images/
 │   ├── Details.png
 │   ├── Model.png
-│   ├── Overview Details.png
-│   ├── Time Analysis.png
+│   ├── Overview_Details.png
+│   ├── Time_Analysis.png
 │   └── dashboard_overview.png
 └── README.md
 ```
